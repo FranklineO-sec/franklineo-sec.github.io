@@ -1,5 +1,5 @@
 ---
-title: "Attacktive Directory"
+title: "Active Directory Enumeration & Kerberoasting Lab (Attacktive Directory)"
 date: 2026-08-09
 draft: false
 tags: ["Active Directory", "Kerberos", "Windows", "TryHackMe", "Pentesting"]
