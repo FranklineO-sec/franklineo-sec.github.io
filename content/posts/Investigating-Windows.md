@@ -1,5 +1,5 @@
 ---
-title: "Investigating Windows: Incident Report"
+title: "Windows Endpoint Compromise & Persistence Investigation: Incident Report"
 date: 2026-08-24
 draft: false
 tags: ["Incident Response", "Windows Forensics", "PowerShell", "Persistence", "TryHackMe"]
