@@ -68,7 +68,7 @@ showDate: false
       Cybersecurity analyst combining a foundation in health records and data governance with hands-on experience in incident response, network traffic forensics, Active Directory security, and cyber risk compliance.
     </p>
     <p class="fo-targets">
-      <strong>Target roles:</strong> Security Analyst • SOC Analyst (Tier 1 / Tier 2) • Threat Hunter • Health Informatics &amp; Information Security Specialist
+      <strong>Target roles:</strong> Security Analyst • SOC Analyst (Tier 1 / Tier 2) • Health Informatics &amp; Information Security Specialist
     </p>
     <div class="fo-links">
       <a class="fo-btn fo-primary" href="../Frankline_Otieno_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
