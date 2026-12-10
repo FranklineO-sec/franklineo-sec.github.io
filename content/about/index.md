@@ -67,6 +67,9 @@ showDate: false
     <p class="fo-brief">
       Cybersecurity analyst combining a foundation in health records and data governance with hands-on experience in incident response, network traffic forensics, Active Directory security, and cyber risk compliance.
     </p>
+    <p class="fo-targets">
+      <strong>Target roles:</strong> Security Analyst • SOC Analyst (Tier 1 / Tier 2) • Threat Hunter • Health Informatics &amp; Information Security Specialist
+    </p>
     <div class="fo-links">
       <a class="fo-btn fo-primary" href="../Frankline_Otieno_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
       <a class="fo-btn" href="https://www.linkedin.com/in/frankline-otieno" target="_blank" rel="noopener me">LinkedIn</a>
@@ -75,16 +78,6 @@ showDate: false
     </div>
   </div>
 </div>
-
-## Professional Summary
-
-I am a Security Analyst and **Bachelor of Science in Health Records and Information Management** graduate from Kenyatta University. My work bridges healthcare information governance and technical cybersecurity operations, with a focus on log monitoring, incident investigation, vulnerability assessment, and risk compliance.
-
-Through **Frankline's Terminal Insights**, I document structured incident response reports, network packet investigations, and penetration testing labs, translating raw technical telemetry into clear findings and actionable remediation.
-
-**Target roles:** Security Analyst • SOC Analyst (Tier 1 / Tier 2) • Incident Responder • Health Informatics & Information Security Specialist
-
----
 
 ## Technical Skills
 
@@ -100,10 +93,7 @@ Through **Frankline's Terminal Insights**, I document structured incident respon
 
 - **Security Analyst Track**: Cyber Shujaa *(Graduated April 2026)*
 - **Cisco Ethical Hacker Track**: Cyber Shujaa *(Graduated August 2025)*
-- **IT Support & Networking Fundamentals**: Google & Cisco Networking Academy
 - **AI Career Essentials**: ALX Africa *(July 2024)*
-
-Verified badges are available on my [Credly profile](https://www.credly.com/users/frankline-otieno.4bee4d61/badges#credly).
 
 ---
 
