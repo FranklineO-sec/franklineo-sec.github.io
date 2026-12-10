@@ -1,5 +1,6 @@
 ---
 title: "Projects"
-description: "Hands-on cybersecurity labs, detection engineering builds, and forensic investigations."
-cardView: true
+description: "Hands-on security builds, penetration testing labs, and forensic investigations."
 ---
+
+Hands-on security projects from my lab work. Each one covers the objective, methodology, evidence, findings, and remediation.
