@@ -33,6 +33,6 @@ This site holds my incident response reports, penetration testing labs, and secu
 
 ### Start Exploring
 
-[Projects](projects/) * [Blog(Writeups)](posts/) * [Categories](categories/) * [About Me](about/) 
+[Projects](projects/) &bull; [Blog(Writeups)](posts/) &bull; [Categories](categories/) &bull [About Me](about/) 
 
 *Investigate. Document. Secure.*
