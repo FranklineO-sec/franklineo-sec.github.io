@@ -1,18 +1,19 @@
 ---
-title: "Welcome"
-description: "Cybersecurity writeups, forensic investigations, and practical security research."
+title: "Frankline Otieno Odero"
+description: "Cybersecurity Analyst — Incident Response, Digital Forensics, and Security Labs"
 ---
 
-# Explore Cybersecurity Through Practice
+## Security Analyst & Digital Forensics Portfolio
 
-Hi guys, I'm Frankline, and this is my blog where I document my hands-on journey in cybersecurity through CTF writeups, digital forensics investigations, penetration testing labs, and security research. I share the tools, techniques, challenges, and lessons behind each investigation. 
+I am a Security Analyst with a BSc in Health Records and Information Management. I work on log analysis, network traffic forensics, Active Directory security, and risk compliance.
 
-My goal is to turn practical experience into useful knowledge for anyone learning cybersecurity or sharpening their technical skills. It’s a growing collection of real-world experiments, problem-solving approaches, and security insights that reflect my continuous learning journey.
+This site holds my incident response reports, penetration testing labs, and security projects. Each writeup breaks down how an attack works, the evidence left behind, and how to fix or detect it.
 
-## Start Exploring
+### Start Exploring
 
-- [Latest Posts](/posts/)
-- [Categories](/categories/)
-- [About Me](/about/)
+* [Projects](projects/) — Hands-on security builds and lab environments
+* [Blog](posts/) — Step-by-step incident reports and CTF walkthroughs
+* [Categories](categories/) — Browse work by topic (DFIR, Active Directory, Network Analysis)
+* [About Me & CV](about/) — Background, certifications, skills, and contact details
 
-> Learn. Analyze. Secure.
+*Investigate. Document. Secure.*
