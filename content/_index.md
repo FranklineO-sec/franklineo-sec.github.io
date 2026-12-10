@@ -35,8 +35,8 @@ This site holds my incident response reports, penetration testing labs, and secu
 
 <ul class="fo-nav">
   <li><a href="projects/">Projects</a><span class="fo-desc">Hands-on security builds and lab environments</span></li>
-  <li><a href="posts/">Writeups</a><span class="fo-desc">Step-by-step incident reports and CTF walkthroughs</span></li>
-  <li><a href="categories/">Categories</a><span class="fo-desc">Browse work by topic (DFIR, Active Directory, Network Analysis)</span></li>
+  <li><a href="posts/">Blog</a><span class="fo-desc">Step-by-step incident reports and CTF walkthroughs</span></li>
+  <li><a href="categories/">Categories</a><span class="fo-desc">Browse work by topic</span></li>
   <li><a href="about/">About Me &amp; CV</a><span class="fo-desc">Background, certifications, skills, and contact details</span></li>
 </ul>
 
