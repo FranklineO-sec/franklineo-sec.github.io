@@ -11,9 +11,6 @@ This site holds my incident response reports, penetration testing labs, and secu
 
 ### Start Exploring
 
-* [Projects](projects/) — Hands-on security builds and lab environments
-* [Blog](posts/) — Step-by-step incident reports and CTF walkthroughs
-* [Categories](categories/) — Browse work by topic (DFIR, Active Directory, Network Analysis)
-* [About Me & CV](about/) — Background, certifications, skills, and contact details
+* [Projects](projects/) — Hands-on security builds and lab environment * [Blog](posts/) — Step-by-step incident reports and CTF walkthroughs * [Categories](categories/) — Browse work by topic (DFIR, Active Directory, Network Analysis) * [About Me & CV](about/) — Background, certifications, skills, and contact details
 
 *Investigate. Document. Secure.*
