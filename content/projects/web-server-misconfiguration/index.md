@@ -5,7 +5,6 @@ description: "Identified enabled directory indexing and exposed configuration fi
 summary: "Used Nikto to discover an indexed /config/ directory on an Apache server, manually verified unauthenticated access to configuration-related files, and documented hardening steps for Apache and Nginx."
 tags: ["Nikto", "Information Disclosure", "Directory Listing", "Apache", "Web Server Hardening", "Kali Linux"]
 categories: ["Penetration Testing"]
-featureimage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGIQyokBk_UPm7Phdt3wonrDIN_FqLwxE7GaJ0LRL9NA&s=10"
 showTableOfContents: true
 showReadingTime: true
 showDate: true
