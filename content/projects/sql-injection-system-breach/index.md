@@ -5,7 +5,6 @@ description: "A single SQL injection escalated to full Linux host compromise thr
 summary: "Exploited a SQL injection flaw in DVWA, extracted and cracked MD5 password hashes, and reused the recovered credentials to gain SSH access to the underlying host."
 tags: ["SQL Injection", "SQLMap", "Password Cracking", "Credential Reuse", "SSH", "DVWA", "Kali Linux"]
 categories: ["Penetration Testing"]
-featureimage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwepXrEjtcMl23PIKwTjFOHQNlk8B7LpXHyQL4oo12Fw&s=10"
 showTableOfContents: true
 showReadingTime: true
 showDate: true
