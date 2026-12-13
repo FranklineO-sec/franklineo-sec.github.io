@@ -1,6 +1,6 @@
 ---
 title: "SQL Injection to Systems Compromise"
-date: 2025-08-01
+date: 2025-08-22
 description: "A single SQL injection escalated to full Linux host compromise through weak MD5 password storage and credential reuse."
 summary: "Exploited a SQL injection flaw in DVWA, extracted and cracked MD5 password hashes, and reused the recovered credentials to gain SSH access to the underlying host."
 tags: ["SQL Injection", "SQLMap", "Password Cracking", "Credential Reuse", "SSH", "DVWA", "Kali Linux"]
